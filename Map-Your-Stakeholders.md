@@ -26,12 +26,12 @@ To start filling out his map, Luca needs to use stakeholder management strategie
 
 ### Identify the advertiser stakeholders:
 
-**Founder**: Business owners typically care about revenues, profit, competitors and share prices. Examples would include  Alice & Fionnuala.
-**C-Level**: CXOs typically care about business objectives and look at a range of investments opportunities to achieve these objectives: talent, mergers and acquisitions, business development, supply chain efficiency, product innovation and marketing. Tends to have access to budgets.
-**VP**: Typically care about strategies to reach business goals.Eg the VP of Marketing could care about awareness, consideration, purchase, loyalty
-**Directors**: Typically care about the implementation of strategies. Their budget maybe capped annually or quarterly. Eg Marketing Director could care about reach and frequency, engagement and conversions.
-**Managers**: Typically care about specific KPIs and day to day concerns. They may not make decisions on budget. For example the campaign manager could care about effective audience targeting and bidding or profitability.
-**Frontline**: Like managers , frontline staff typically care about specific KPIs, they may not be the decision makers on budget.
+* **Founder**: Business owners typically care about revenues, profit, competitors and share prices. Examples would include  Alice & Fionnuala.
+* **C-Level**: CXOs typically care about business objectives and look at a range of investments opportunities to achieve these objectives: talent, mergers and acquisitions, business development, supply chain efficiency, product innovation and marketing. Tends to have access to budgets.
+* **VP**: Typically care about strategies to reach business goals.Eg the VP of Marketing could care about awareness, consideration, purchase, loyalty
+* **Directors**: Typically care about the implementation of strategies. Their budget maybe capped annually or quarterly. Eg Marketing Director could care about reach and frequency, engagement and conversions.
+* **Managers**: Typically care about specific KPIs and day to day concerns. They may not make decisions on budget. For example the campaign manager could care about effective audience targeting and bidding or profitability.
+* **Frontline**: Like managers , frontline staff typically care about specific KPIs, they may not be the decision makers on budget.
 
 ### Identify the agency or Client side partner 
 
@@ -54,7 +54,7 @@ To start filling out his map, Luca needs to use stakeholder management strategie
 * **Influencer:** This person is formally or informally going to influence whether the buy/decision happens through their opinion. This could be someone who sits on an evaluation panel or someone outside the realm of the formal buy-in process whose opinion is nevertheless influential. It could also be an external party like an agency or adviser, or someone outside the marketing org. An influencer could also be someone who is a supporter of a big idea or project and is motivated to see it to fruition.
 * **Recommender:** This is a person who evaluates (a beta-tester), assesses and validates a purchase or decision – sometimes procurement, could be a technical evaluator, or may be a beneficiary who wants the service outside marketing (e.g. business division or product owner).
 
-Relationship Level
+### Relationship Level
 
 * First Contact:
 * Collaborator:
