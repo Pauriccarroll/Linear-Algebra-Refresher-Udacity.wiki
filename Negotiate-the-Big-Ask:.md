@@ -102,9 +102,22 @@ Think about an item matrix as having an x-axis and a y-axis.
 * **Contentious items**: Contentious items are important to both Google and the partner or customer. They include things like: Terms, Incentives, Growth, Spend, Revenue Shares.
 * ***Trade-off items***: Trade-off items are those that are very important to Google but easy for the partner or customer to give. They can include: volume incentive, case study, referrals, broader partnership opportunities and adoption of strategic priority products.
 
-They can include:
-**Contentious items**:
-**Trade-off items**: 
+### Craft a clear and compelling message:
+
+
+**Tell a compelling story:** Many negotiators focus on closing the deal instead of telling a story that will resonate after the meeting is over. Dr. Medvec, a top negotiations expert, explains that communicating Google’s differentiators through a compelling story is an expert move. 
+
+**Identify which Google differentiators:** address the partner or customer’s pressing business objectives. In this example, one pressing business objective was to 're-engage lapsed users’, and a Google differentiator that helps them achieve this goal is to offer updates on user analytics and site or platform behavior.
+
+When you’ve completed this mapping, weave them all together to craft a clear, compelling message that the customer will remember. In this example, the negotiator crafted a message to show how Google products can help track users, how Google can be a valuable creative partner as well as how Google products can help the business re-engage lapsed users. You can review this message in detail below this video at your own time. 
+
+Key takeaways:
+
+* **Map objectives to Google differentiators**:In your list of negotiable items, identify which Google differentiators address the partner or customer’s pressing business objectives. When you’ve completed this mapping, weave them all together to craft a clear, compelling message that the customer will remember.
+* **Example of Compelling message**: Customer X] has positioned itself as the No. 1 financial app with more than 80M+ customers. This success has brought new investment from [Investor A]. Of course, investment creates new pressure for results and one area [Customer X] is concerned about are their lapsing users. Key to re-engaging  users back to the [Customer X] is your brand repositioning to “Let's Drive Forward”: driving awareness and adoption of their broader suite of products. Google can help [Customer X] reclaim these lost users, and expand your footprint with them. In addition, Google can help to track your users so you don’t end up with cold users, along with quarterly analysis on where your users are engaging on the site each month. Google can also help to create excellent video content that excites your users to use products besides your free credit reporting tool. This will expand [Customer X]’s footprint with users to reduce the likelihood of lapsed users. Overall, Google can help [Customer X] to achieve the growth that [Customer X] and [Investor A] expect.
+* Tip:  Prepare specifically so that Google's differentiators show up strongly in your negotiation. Dr. Medvec warns that, “If you aren't differentiating, you're commoditising.”
+
+
 
 
 
@@ -120,3 +133,4 @@ Negotiation Strategy Guide [here](https://docs.google.com/presentation/d/1cxDY-t
 
 What are the key business objectives that you have coming in?
 What items can I put on the table that will strengthen my relationship with the key stakeholders?
+When you prepare for a negotiation, do you focus on closing the deal or telling a compelling story? 
