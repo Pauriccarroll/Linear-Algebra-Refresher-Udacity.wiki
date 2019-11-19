@@ -64,6 +64,29 @@ To start filling out his map, Luca needs to use stakeholder management strategie
 
 Stakeholder Map: This should include ; name, title, organisation, type, role in buy-in process, relationship status.
 
+### Visual Mapping:
+
+* Visual mapping is an exercise you can use to further determine which stakeholders are most useful to engage and build a relationship with.
+
+* Luca creates a simple matrix where the X axis measures the stakeholder's interest in the project from low to high. The Y axis measures the stakeholder's influence over the project from low to high.
+
+* Help Luca by placing his stakeholders into the appropriate quadrant of the matrix, based on what their profile suggests about their influence and interest in the project.
+
+### Priortise
+
+* High Interest, High Influence: This is the most important group of stakeholders. These people have high power in the project, that either comes from their operational role or their role on the project. For example, the sponsor and your manager. You want to manage this group closely, build trusted relationships and ensure that they stay interested in the project as it progresses.
+* Low Interest, high influence: This is your next priority group, which might seem strange as people who fall into this category have already expressed their lack of interest in your project. The reason you want to work with this group is that they are powerful people in their own right. They have the opportunity (potentially) to cancel your project or to block its progress. Equally, if you keep them on side, they could help you move the project forward.
+* High Interest, low influence: Your project coordinator falls into this category, and perhaps other people on the very outskirts of the project. They are people who can’t really shape the future evolution of the project, but they are very interested in the outcome.
+* Low interest, low influence: This is the group that you will spend the least time working with. However, that is not to say that you won’t spend any time engaging this stakeholder group. They may want less information, but you can’t ignore them. You will want to monitor their involvement to check that their position hasn’t changed. That’s because one day someone in this group may find themselves in a position of power, and they are far more likely to help if they have some idea of what the project is all about.
+
+## Make it actionable:
+
+* **High interest / High influence:** Anticipate and meet all needs. This is the group that you should try to keep satisfied: they are your main stakeholders when it comes to this project.
+* **High interest / Low influence**: Keep completely informed. The strategy with this group is to keep them informed of what is going on. Ideally, you want to spend enough time with them to ensure that they don’t have any major issues to raise (or that they have spotted something that you haven’t) but not so much time that it drains your ability to actively engage the high power stakeholders.
+* **Low interest / High influence:** Manage thoroughly. Working with this group is a fine line – you want to give them enough information to ensure that they have all the data and background that they need, but you recognize that they don’t really care so you don’t want to make a nuisance of yourself by sending too much information.
+* **Low interest / low influence**: Regular, minimal contact. You'll want to monitor their involvement to check that their position hasn’t changed.
+
+
 
 ## Questions:
 
@@ -73,6 +96,15 @@ Who needs to be involved if we want to get the sale?
 Who is going to be affected by this solution when we go to implement it and move forward?
 Who did the pod engage on previous deals?
 Who at the advertising agency should we partner with to develop a recommendation?
+
+## Resources:
+
+Basic client[here](https://docs.google.com/spreadsheets/d/1Kkmg5W3Vhoz9Uqp16O6eDgiOEdt6F2x8DRnvB7xVJI0/edit#gid=0)
+Global Client [here](https://docs.google.com/spreadsheets/d/1K_ckZozrnPdnctqK-j7B84mTeilbg0KTfhk2GWZzwRc/edit#gid=7)
+Complex Client [here](https://docs.google.com/spreadsheets/d/1uH0h6mY0GAmuw1H3qH8sJOEVj2JOYJJgqz9QNSt9d_Q/edit)
+Map you stakeholders [here](https://docs.google.com/document/d/1jwm8rTr3Q9REj6POcrfC0IySjNWnsxudoPN2ZZ7ob5M/edit)
+
+
 
 
 
