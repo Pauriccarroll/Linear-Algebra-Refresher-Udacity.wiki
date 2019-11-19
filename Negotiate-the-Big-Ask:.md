@@ -136,6 +136,7 @@ When you’ve completed this mapping, weave them all together to craft a clear, 
 ## Resources:
 
 Negotiation Strategy Guide [here](https://docs.google.com/presentation/d/1cxDY-tgRGCj8kGUtX296oPfDULU1GPM12rDUJRv7SmU/edit#slide=id.p1)
+Sales Mastery - Negotiate the Big Ask [here](https://google.exceedlms.com/student/path/59802-negotiate-the-big-ask)
 
 ## Questions:
 
