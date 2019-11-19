@@ -47,5 +47,9 @@ To start filling out his map, Luca needs to use stakeholder management strategie
 
 **Account Manager/Account Executive**: Account managers typically handle the day-to-day liaison and running of account. One AE may work on several accounts. They keep in touch with the customer’s marketing department on a daily basis, coordinate agency departments (creative, media, production), and fulfill short-term objectives.
 
+How to prepa
+
+
+
 
 
