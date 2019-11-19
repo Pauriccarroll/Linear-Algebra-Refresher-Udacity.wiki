@@ -63,8 +63,7 @@ Negotiable items that can help you build strong relationships with key stakehold
 
 * **Best Alternative To Negotiated Agreement or BATNA** : In this video, you’ll learn how to set ambitious goals by analysing the weaknesses in your customer or partner’s alternatives or their “Plan B”. In this video we’ll often refer to the Plan B as the  Best Alternative To Negotiated Agreement or BATNA. This strategy can apply to customers, partners, or really anyone who’s on the other side of a negotiation. Most likely you already know your partner or customer’s BATNA because they’ve told you what they’re likely to do if the deal with Google doesn’t come through. Knowing your partner or customer’s BATNA is the first step. Next, you’ll need to analyze it. Use the standard BATNA Analysis Tool to analyse your partner or customer’s Plan B. This tool might look different for Ads, than it does for Partnerships or Business Development. The tool typically contains 10 or fewer questions that help you analyse the customer’s options, time constraints, risks, and internal or external distractions. 
 
-
-BATNA Analysis Tool: 
+**BATNA Analysis Tool:**
 
 1. How much impact has Google had on the customers business?
 2. How many segments of the customers business do Google's services touch?
@@ -85,9 +84,33 @@ BATNA Analysis Tool:
 * Use your BATNA to set an appropriate goal: 
 
 
-
-
 ## Put the Right Items on the Table.
+
+In this section we will cover the following two items:
+
+1. Create an item matrix.
+2. Craft a clear and compelling message.
+
+Think about an item matrix as having an x-axis and a y-axis. 
+
+* The x-axis shows what's important to Google and what’s easy for Google to give. The y-axis shows what's important to the partner or customer and what they may find easy to concede to Google. 
+* According to Dr. Medvec, an item matrix ensures that you spend the most time talking about issues that matter to the partner or customer. 
+* Let’s start with the quadrant that's high on both the X and Y axes. We call those the contentious items. 
+* Contentious items are important to both Google and the partner or customer. That's where you’ll find things like terms, price, spend, or growth. 
+
+**Story telling items**:Storytelling items are those that are very important to the partner or customer but easy for Google to offer. Issues that differentiate Google and address the partner or customer’s pressing business needs will always fit in the storytelling quadrant. For example: Consumer insights, briefing or updates, co-hosted events, research, specialist or PM meeting.
+
+**Contentious items**: Contentious items are important to both Google and the partner or customer. They include things like: Terms, Incentives, Growth, Spend, Revenue Shares.
+
+***Trade-off items***: Trade-off items are those that are very important to Google but easy for the partner or customer to give. They can include: volume incentive, case study, referrals, broader partnership opportunities and adoption of strategic priority products.
+
+They can include:
+**Contentious items**:
+**Trade-off items**: 
+
+
+
+
 
 ## Purpose Multiple Solutions and Close.
 
