@@ -1,7 +1,5 @@
 # GCS Turn Your Stakeholders into Advocates:
 
-# LCS Turn Your Stakeholders into Advocates:
-
 # Learning Objectives:
 
 * Identify stakeholders and decisions makers
@@ -47,7 +45,34 @@ To start filling out his map, Luca needs to use stakeholder management strategie
 
 **Account Manager/Account Executive**: Account managers typically handle the day-to-day liaison and running of account. One AE may work on several accounts. They keep in touch with the customer’s marketing department on a daily basis, coordinate agency departments (creative, media, production), and fulfill short-term objectives.
 
-How to prepa
+## Roles in the buy-in process
+
+* **Advisor**: A trusted confidante who is willing and able to guide you on the buy-in process. Generally, it is someone in the client or agency with whom we have a long standing relationship and who is a strong advocate for Google. They can provide guidance on buyer values (what is important to people), process, pricing, budget cycles and competitive context.  Often, the guidance you get from the advisor can determine success.
+* **Approver**: The person who must consent to the purchase or decision for it to happen. The approver has the power of veto but is not the buyer per se. Typically, this is a financial controller/CFO or CMO. It sometimes can be the CEO.
+* **Blocker**: Someone who is against the deal or decision and could cause the whole deal to come tumbling down or fall apart.
+* **Decision Maker**: The person who ultimately makes a final choice for your client. This person could be within your client or at their agency. It could be the person who has the budget and ultimately signs the order and pays. This person could also be much higher-level, someone who decides whether or not to partner strategically with you/Google.
+* **Influencer:** This person is formally or informally going to influence whether the buy/decision happens through their opinion. This could be someone who sits on an evaluation panel or someone outside the realm of the formal buy-in process whose opinion is nevertheless influential. It could also be an external party like an agency or adviser, or someone outside the marketing org. An influencer could also be someone who is a supporter of a big idea or project and is motivated to see it to fruition.
+* **Recommender:** This is a person who evaluates (a beta-tester), assesses and validates a purchase or decision – sometimes procurement, could be a technical evaluator, or may be a beneficiary who wants the service outside marketing (e.g. business division or product owner).
+
+Relationship Level
+
+* First Contact:
+* Collaborator:
+* Opponent:
+* Acquaintance:
+* Advocate: 
+
+Stakeholder Map: This should include ; name, title, organisation, type, role in buy-in process, relationship status.
+
+
+## Questions:
+
+Who will be the decision-maker(s)?
+Who has the budget authority?
+Who needs to be involved if we want to get the sale?
+Who is going to be affected by this solution when we go to implement it and move forward?
+Who did the pod engage on previous deals?
+Who at the advertising agency should we partner with to develop a recommendation?
 
 
 
