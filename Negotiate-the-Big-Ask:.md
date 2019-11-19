@@ -98,11 +98,9 @@ Think about an item matrix as having an x-axis and a y-axis.
 * Let’s start with the quadrant that's high on both the X and Y axes. We call those the contentious items. 
 * Contentious items are important to both Google and the partner or customer. That's where you’ll find things like terms, price, spend, or growth. 
 
-**Story telling items**:Storytelling items are those that are very important to the partner or customer but easy for Google to offer. Issues that differentiate Google and address the partner or customer’s pressing business needs will always fit in the storytelling quadrant. For example: Consumer insights, briefing or updates, co-hosted events, research, specialist or PM meeting.
-
-**Contentious items**: Contentious items are important to both Google and the partner or customer. They include things like: Terms, Incentives, Growth, Spend, Revenue Shares.
-
-***Trade-off items***: Trade-off items are those that are very important to Google but easy for the partner or customer to give. They can include: volume incentive, case study, referrals, broader partnership opportunities and adoption of strategic priority products.
+* **Story telling items**:Storytelling items are those that are very important to the partner or customer but easy for Google to offer. Issues that differentiate Google and address the partner or customer’s pressing business needs will always fit in the storytelling quadrant. For example: Consumer insights, briefing or updates, co-hosted events, research, specialist or PM meeting.
+* **Contentious items**: Contentious items are important to both Google and the partner or customer. They include things like: Terms, Incentives, Growth, Spend, Revenue Shares.
+* ***Trade-off items***: Trade-off items are those that are very important to Google but easy for the partner or customer to give. They can include: volume incentive, case study, referrals, broader partnership opportunities and adoption of strategic priority products.
 
 They can include:
 **Contentious items**:
