@@ -6,7 +6,9 @@
 
 ## Build your knowledge:
 
-* Prepare for negotiation / Put the Right Items on the Table / Purpose Multiple Solutions and Close.
+* Prepare for negotiation.
+* Put the Right Items on the Table.
+* Purpose Multiple Solutions and Close.
 
 ## Practise Your Skills:
 
