@@ -126,20 +126,17 @@ When you’ve completed this mapping, weave them all together to craft a clear, 
 * Tip:  Prepare specifically so that Google's differentiators show up strongly in your negotiation. Dr. Medvec warns that, “If you aren't differentiating, you're commoditising.”
 
 
-
-
-
-
-
 ## Purpose Multiple Solutions and Close.
+
+In this section we will cover the following area's:
+
+1. Create multiple equivalent simultaneous offers (MESO).
+2. Create a concession strategy.
+3. Deliver the offer.
 
 ## Resources:
 
 Negotiation Strategy Guide [here](https://docs.google.com/presentation/d/1cxDY-tgRGCj8kGUtX296oPfDULU1GPM12rDUJRv7SmU/edit#slide=id.p1)
 Sales Mastery - Negotiate the Big Ask [here](https://google.exceedlms.com/student/path/59802-negotiate-the-big-ask)
 
-## Questions:
 
-What are the key business objectives that you have coming in?
-What items can I put on the table that will strengthen my relationship with the key stakeholders?
-When you prepare for a negotiation, do you focus on closing the deal or telling a compelling story? 
