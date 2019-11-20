@@ -117,6 +117,13 @@ Ask your positive influencers how to better approach a blocker
 * Who did the pod engage on previous deals?
 * Who at the advertising agency should we partner with to develop a recommendation?
 
+Four Key Phases for developing your stakeholder map:
+
+Identify: 
+Analyse: Role & Relationship Level & Relationship Status
+Visualise:
+Priortise: Visual mapping based on stakeholder influence and stakeholder interest.
+
 ## Resources:
 
 * Basic client [here](https://docs.google.com/spreadsheets/d/1Kkmg5W3Vhoz9Uqp16O6eDgiOEdt6F2x8DRnvB7xVJI0/edit#gid=0)
@@ -125,12 +132,9 @@ Ask your positive influencers how to better approach a blocker
 * Map you stakeholders  [here](https://docs.google.com/document/d/1jwm8rTr3Q9REj6POcrfC0IySjNWnsxudoPN2ZZ7ob5M/edit)
 * Powerful CXO questions [here](https://docs.google.com/document/d/116MlA6pOe5R47y3WYpSSVrKe6EXyeAmD4PtHHl0z6D8/edit)
 Know your customer guide [here](https://docs.google.com/presentation/d/1PE3xFnm6I1WD7iEnI0euvUBCAZaRBC9QZGNh53iz_Jg/edit#slide=id.g36706a1e12_0_1)
+Map you stakeholders [here](https://docs.google.com/document/d/1jwm8rTr3Q9REj6POcrfC0IySjNWnsxudoPN2ZZ7ob5M/edit)
 
-Four Key Phases for developing your stakeholder map:
 
-Identify: Who will
-Analyse: be the decision maker be involvedy, who needs tooritauthbudget (s), who has the isualise
-Priortise:
 
 
 
