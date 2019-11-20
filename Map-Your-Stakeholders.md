@@ -99,10 +99,10 @@ Stakeholder Map: This should include ; name, title, organisation, type, role in 
 
 ## Resources:
 
-Basic client[here](https://docs.google.com/spreadsheets/d/1Kkmg5W3Vhoz9Uqp16O6eDgiOEdt6F2x8DRnvB7xVJI0/edit#gid=0)
-Global Client [here](https://docs.google.com/spreadsheets/d/1K_ckZozrnPdnctqK-j7B84mTeilbg0KTfhk2GWZzwRc/edit#gid=7)
-Complex Client [here](https://docs.google.com/spreadsheets/d/1uH0h6mY0GAmuw1H3qH8sJOEVj2JOYJJgqz9QNSt9d_Q/edit)
-Map you stakeholders [here](https://docs.google.com/document/d/1jwm8rTr3Q9REj6POcrfC0IySjNWnsxudoPN2ZZ7ob5M/edit)
+* Basic client[here](https://docs.google.com/spreadsheets/d/1Kkmg5W3Vhoz9Uqp16O6eDgiOEdt6F2x8DRnvB7xVJI0/edit#gid=0)
+* Global Client [here](https://docs.google.com/spreadsheets/d/1K_ckZozrnPdnctqK-j7B84mTeilbg0KTfhk2GWZzwRc/edit#gid=7)
+* Complex Client [here](https://docs.google.com/spreadsheets/d/1uH0h6mY0GAmuw1H3qH8sJOEVj2JOYJJgqz9QNSt9d_Q/edit)
+* Map you stakeholders [here](https://docs.google.com/document/d/1jwm8rTr3Q9REj6POcrfC0IySjNWnsxudoPN2ZZ7ob5M/edit)
 
 
 
