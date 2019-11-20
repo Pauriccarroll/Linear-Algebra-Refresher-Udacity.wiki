@@ -90,12 +90,12 @@ Stakeholder Map: This should include ; name, title, organisation, type, role in 
 
 ## Questions:
 
-Who will be the decision-maker(s)?
-Who has the budget authority?
-Who needs to be involved if we want to get the sale?
-Who is going to be affected by this solution when we go to implement it and move forward?
-Who did the pod engage on previous deals?
-Who at the advertising agency should we partner with to develop a recommendation?
+* Who will be the decision-maker(s)?
+* Who has the budget authority?
+* Who needs to be involved if we want to get the sale?
+* Who is going to be affected by this solution when we go to implement it and move forward?
+* Who did the pod engage on previous deals?
+* Who at the advertising agency should we partner with to develop a recommendation?
 
 ## Resources:
 
