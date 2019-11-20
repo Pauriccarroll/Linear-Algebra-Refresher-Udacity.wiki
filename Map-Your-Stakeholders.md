@@ -74,10 +74,10 @@ Stakeholder Map: This should include ; name, title, organisation, type, role in 
 
 ### Priortise
 
-* High Interest, High Influence: This is the most important group of stakeholders. These people have high power in the project, that either comes from their operational role or their role on the project. For example, the sponsor and your manager. You want to manage this group closely, build trusted relationships and ensure that they stay interested in the project as it progresses.
-* Low Interest, high influence: This is your next priority group, which might seem strange as people who fall into this category have already expressed their lack of interest in your project. The reason you want to work with this group is that they are powerful people in their own right. They have the opportunity (potentially) to cancel your project or to block its progress. Equally, if you keep them on side, they could help you move the project forward.
-* High Interest, low influence: Your project coordinator falls into this category, and perhaps other people on the very outskirts of the project. They are people who can’t really shape the future evolution of the project, but they are very interested in the outcome.
-* Low interest, low influence: This is the group that you will spend the least time working with. However, that is not to say that you won’t spend any time engaging this stakeholder group. They may want less information, but you can’t ignore them. You will want to monitor their involvement to check that their position hasn’t changed. That’s because one day someone in this group may find themselves in a position of power, and they are far more likely to help if they have some idea of what the project is all about.
+* **High Interest, High Influence**: This is the most important group of stakeholders. These people have high power in the project, that either comes from their operational role or their role on the project. For example, the sponsor and your manager. You want to manage this group closely, build trusted relationships and ensure that they stay interested in the project as it progresses.
+* **Low Interest, high influence**: This is your next priority group, which might seem strange as people who fall into this category have already expressed their lack of interest in your project. The reason you want to work with this group is that they are powerful people in their own right. They have the opportunity (potentially) to cancel your project or to block its progress. Equally, if you keep them on side, they could help you move the project forward.
+* **High Interest, low influence**: Your project coordinator falls into this category, and perhaps other people on the very outskirts of the project. They are people who can’t really shape the future evolution of the project, but they are very interested in the outcome.
+* **Low interest, low influence**: This is the group that you will spend the least time working with. However, that is not to say that you won’t spend any time engaging this stakeholder group. They may want less information, but you can’t ignore them. You will want to monitor their involvement to check that their position hasn’t changed. That’s because one day someone in this group may find themselves in a position of power, and they are far more likely to help if they have some idea of what the project is all about.
 
 ## Make it actionable:
 
@@ -86,6 +86,26 @@ Stakeholder Map: This should include ; name, title, organisation, type, role in 
 * **Low interest / High influence:** Manage thoroughly. Working with this group is a fine line – you want to give them enough information to ensure that they have all the data and background that they need, but you recognize that they don’t really care so you don’t want to make a nuisance of yourself by sending too much information.
 * **Low interest / low influence**: Regular, minimal contact. You'll want to monitor their involvement to check that their position hasn’t changed.
 
+## Classify: Relationship Types
+
+**New relationship**: A “new relationship” is someone who is unknown to you or Google. Build a rapport with this person to learn more about them, leading with a true desire to understand their business and personal goals.
+**Influencer**: An “influencer” can help make the marketing deal with Google happen (positive influencer) or cause the deal to fail (negative influencer).  You can also refer to a negative influencer as a "blocker.
+**"Decision maker**: Often a higher-level stakeholder within the company or agency, a “decision maker” ultimately makes a final choice for your customer.
+**Gatekeeper**: A "gatekeeper," such as an administrative business partner or secretary, is someone who can provide access to and schedule time with key team members.
+
+## Strategies to get past blockers:
+
+Use the following strategies the next time you encounter a blocker.
+
+Ask your positive influencers how to better approach a blocker
+
+* Show the blocker why it's worth meeting with the decision maker. For example, if they can’t tell you what the company's business objective is, demonstrate why you need to know that
+* Ask other Googler, such as colleagues in LCS or Google Cloud, for a warm introduction to the decision maker you can't reach
+* Use third-party validation with the blocker to show your value and the value of a partnership
+
+
+
+**
 
 
 ## Questions:
@@ -103,6 +123,8 @@ Stakeholder Map: This should include ; name, title, organisation, type, role in 
 * Global Client [here](https://docs.google.com/spreadsheets/d/1K_ckZozrnPdnctqK-j7B84mTeilbg0KTfhk2GWZzwRc/edit#gid=7)
 * Complex Client [here](https://docs.google.com/spreadsheets/d/1uH0h6mY0GAmuw1H3qH8sJOEVj2JOYJJgqz9QNSt9d_Q/edit)
 * Map you stakeholders  [here](https://docs.google.com/document/d/1jwm8rTr3Q9REj6POcrfC0IySjNWnsxudoPN2ZZ7ob5M/edit)
+* Powerful CXO questions [here](https://docs.google.com/document/d/116MlA6pOe5R47y3WYpSSVrKe6EXyeAmD4PtHHl0z6D8/edit)
+Know your customer guide [here](https://docs.google.com/presentation/d/1PE3xFnm6I1WD7iEnI0euvUBCAZaRBC9QZGNh53iz_Jg/edit#slide=id.g36706a1e12_0_1)
 
 
 
