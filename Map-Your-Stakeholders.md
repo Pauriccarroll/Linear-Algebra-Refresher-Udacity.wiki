@@ -126,6 +126,14 @@ Ask your positive influencers how to better approach a blocker
 * Powerful CXO questions [here](https://docs.google.com/document/d/116MlA6pOe5R47y3WYpSSVrKe6EXyeAmD4PtHHl0z6D8/edit)
 Know your customer guide [here](https://docs.google.com/presentation/d/1PE3xFnm6I1WD7iEnI0euvUBCAZaRBC9QZGNh53iz_Jg/edit#slide=id.g36706a1e12_0_1)
 
+Four Key Phases for developing your stakeholder map:
+
+Identify: Who will
+Analyse: be the decision maker be involvedy, who needs tooritauthbudget (s), who has the isualise
+Priortise:
+
+
+
 
 
 
